@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lifestyle</title>
+    <link rel="stylesheet" href="./style.css">
+    <!-- Animate style -->
+       <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+
+    <!-- AOS -->
+
+    <!-- bootstrap cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <!-- boxicons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">Fashion&City</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto ms-5 mb-2 mb-lg-0">
+                        <li class="nav-item me-3">
+                            <a class="nav-link active" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item me-3">
+                            <a class="nav-link" href="#">About us</a>
+                        </li>
+                        <li class="nav-item me-3">
+                            <a class="nav-link" href="#collection">Collections</a>
+                        </li>
+                        <li class="nav-item me-3">
+                            <a class="nav-link" href="#">New Arrivals</a>
+                        </li>
+                        <li class="nav-item me-3">
+                            <a class="nav-link" href="#">Blogs</a>
+                        </li>
+                        <li class="nav-item me-3">
+                            <a class="nav-link" href="#">Popular</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-5 w-50 p-2" type="search" placeholder="search"
+                            aria-label="Search" />
+                        <button class="btn btn-outline-success me-5" type="submit">Sign up</button>
+                    </form>
+                    <!-- wishlist icon -->
+                    <div class="wish me-4">
+                        <i class='bx bx-heart'></i>
+                        <h5>wishlist</h5>
+                    </div>
+                    <!-- cart icon-->
+                    <div class="cart ms-2">
+                        <i class='bx bx-cart'></i>
+                        <h5>cart</h5>
+                    </div>
+
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="./images/img3.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="./images/img4.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="./images/img5.webp" class="d-block w-100" alt="...">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+        <div class="card-container container-fluid mt-5 ">
+            <h2 class="text-center fs-2 mb-5" id="collection">Collections</h2>
+            <div class="row">
+                <div class="col-3">
+                    <div class="card" style="width: 18rem;">
+                        <img src="./images/men.jpg" class="card-img-top img-fluid  w-100" alt="">
+                        <h2 class="position-absolute bottom-0">Shop men</h2>
+
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div class="card position-relative" style="width: 18rem;">
+                        <img src="./images/fashion-model-1.jpg" class="card-img-top img-fluid " alt="">
+                        <h2 class="position-absolute bottom-0">Shop women</h2>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div class="card position-relative" style="width: 18rem;">
+                        <img src="./images/desi.webp" class="card-img-top img-fluid " alt="">
+                        <h2 class="position-absolute bottom-0">Desi</h2>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div class="card position-relative" style="width: 18rem;">
+                        <img src="./images/genz.webp" class="card-img-top img-fluid " alt="">
+                        <h2 class="position-absolute bottom-0">Western</h2>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+
+
+        <div class="arrivals-container container-fluid mt-5 border-dark">
+            <h2 class="text-center fs-2 mb-5" id="collection">New Arrivals</h2>
+            <div class="row1 d-flex">
+                <div class="col-3">
+                    <div class="card" style="width: 18rem;">
+                        <img src="./images/arrivalsimg1.jpg" class="card-img-top img-fluid  w-100" alt="">
+                        <h3>Upto 40% off</h3>
+
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div class="card position-relative" style="width: 18rem;">
+                        <img src="./images/arrivalsimg5.avif" class="card-img-top img-fluid " alt="">
+                        <h3>Flat 40% off</h3>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div class="card position-relative" style="width: 18rem;">
+                        <img src="./images/arrivalsimg3.webp" class="card-img-top img-fluid " alt="">
+                        <h3>Upto 40% off</h3>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div class="card position-relative" style="width: 18rem;">
+                        <img src="./images/arrivalsimg4.jpg" class="card-img-top img-fluid " alt="">
+                        <h3>Upto 40% off</h3>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+
+
+        <!-- gallery -->
+        <div class="gallery container" id="gallery">
+            <h2 class="text-center fs-1">Gallery</h2>
+            <div class="row mb-3">
+                <div class="col-12 position-relative">
+                    <img src="./images/galleryimg1.jpg" alt="">
+                </div>
+            </div>
+            <div class="row2 d-flex">
+                <div class="col-3">
+                    <img src="./images/galleryimg2.webp" alt="">
+                </div>
+                <div class="col-3">
+                    <img src="./images/galleryimg3.webp" alt="">
+                </div>
+                <div class="col-3">
+                    <img src="./images/galleryimg4.jpg" alt="">
+                </div>
+                <div class="col-3">
+                    <img src="./images/cosmetics.webp" alt="">
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- footer -->
+
+    <footer id="footer">
+        <div class="section1 text-center mt-5" id="footer-section1">
+            <h3>Download our apps</h3>
+            <p>Shop our products and offers on-the-go.</p>
+
+        </div>
+        <div class="footer-container d-flex justify-content-around" id="footer-list">
+            <div class="section2">
+                <h3>Women</h3>
+                <ul>
+                    <li class="list-links"><a href="">Tops</a></li>
+                    <li class="list-links"><a href="">Ethnic wear</a></li>
+                    <li class="list-links"><a href="">Bottoms</a></li>
+                    <li class="list-links"><a href="">Dresses</a></li>
+                    <li class="list-links"><a href="">Winter wear</a></li>
+                    <li class="list-links"><a href="">Sports wear</a></li>
+                    <li class="list-links"><a href="">Beauty</a></li>
+    
+                </ul>
+    
+            </div>
+            <div class="section3">
+                <h3>Men</h3>
+                <ul>
+                    <li class="list-links"><a href="">Shirts</a></li>
+                    <li class="list-links"><a href="">Bottoms</a></li>
+                    <li class="list-links"><a href="">Grooming</a></li>
+                    <li class="list-links"><a href="">Watches</a></li>
+                    <li class="list-links"><a href="">Sports wear</a></li>
+    
+                </ul>
+    
+            </div>
+            <div class="section4">
+                <h3>Kids</h3>
+                <ul>
+                    <li class="list-links"><a href="">Girls clothing</a></li>
+                    <li class="list-links"><a href="">Boys clothing</a></li>
+                    <li class="list-links"><a href="">Infants girls</a></li>
+                    <li class="list-links"><a href="">Infants boys</a></li>
+                    <li class="list-links"><a href="">Add ons</a></li>
+    
+                </ul>
+    
+            </div>
+            <div class="section5">
+                <h3>Beauty</h3>
+                <ul>
+                    <li class="list-links"><a href="">Makeup lips</a></li>
+                    <li class="list-links"><a href="">Makeup eyes</a></li>
+                    <li class="list-links"><a href="">Makeup face</a></li>
+                    <li class="list-links"><a href="">Nails</a></li>
+                    <li class="list-links"><a href="">Perfumes</a></li>
+    
+                </ul>
+    
+            </div>
+        </div>
+    </footer>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+
+</html>

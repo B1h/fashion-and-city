@@ -1,0 +1,65 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing:border-box;
+    list-style-type: none;
+}
+.navbar-brand{
+    font-weight: 600;
+    font-size: 60px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.navbar-nav{
+    font-weight: 600px;
+    font-size: 18px;
+}
+.card img{
+    height:350px;
+    object-fit: cover;
+}
+.collect:hover{
+    transform: translateY(1.0s);
+}
+.gallery img{
+    width:100%;
+    object-fit :cover;
+}
+.col-3 h2{
+    color: black;
+    font-weight: 600;
+    margin: 20px;
+    margin-bottom: 20px;
+    font-size: 40px;
+}
+
+.row1 h3{
+    text-align: center;
+}
+.row2 img{
+    object-fit: cover;
+    width:100%;
+    height:300px;
+
+}
+#carouselExampleAutoplaying{
+    margin-top: 50px;
+}
+#collection{
+    margin-top: 250px;
+}
+#gallery{
+    margin-top: 250px;
+}
+#footer{
+    margin-top: 250px;
+}
+#footer-section1{
+    margin-bottom: 100px;
+}
+.footer-container h3{
+    text-align: center;
+}
+.footer-container .list-links a{
+    text-decoration: none;
+    color: grey;
+}
